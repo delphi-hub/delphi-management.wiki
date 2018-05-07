@@ -7,3 +7,9 @@
 | Server Side Rendering  |                        +                       |                       +                       |                       +                       |                        +                       |
 | Performance Ranking    |                       3.                       |                       2.                      |                       -                       |                       1.                       |
 | Technology Differences | Virtual DOM, JSX                               | Virtual DOM                                   | Virtual DOM                                   | Direct DOM                                     |
+
+
+**1. Definition**
+ 
+The main difference between the compared technologies is that React, in contrast to the others, is a UI library and Vue, Nuxt, and Angular are fully fledged frameworks. The difference in using a library and a framework is that the later provides more out of the box functionalities, whereas the former enable the developers to choose on their own which technology they want to use for every feature. When using a framework the developers are bound to the features and functionality provided by it's implementation, but they don't have to implement and choose which implementation should be used. In contrast, when using a library the developers need to choose a framework for each new functionality they want to use, which enables them to customise their technology stack.
+ 
