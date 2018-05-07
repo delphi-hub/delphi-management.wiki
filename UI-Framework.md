@@ -21,4 +21,6 @@ The following articles provide an overview of how to integrate a Scala Play back
 [angular-scalaPlay](https://medium.com/unicorn-supplies/angular-vs-react-vs-vue-a-2017-comparison-c5c52d620176).
 Our research showed that the integration of vue.js and nuxt with Scala Play should be possible, but there are no elaborated examples showing implementations of these technologies.
 
+**3. Performance Ranking**
 
+Performance is an important factor for webapps and therefore, it is mandatory that the chosen frontend framework has a good performance. The following article shows that angular has the highest performance, as it is using direct DOM manipulations instead of virtual DOM ([Performance Comparison Vue React and Angular](https://itnext.io/angular-5-vs-react-vs-vue-6b976a3f9172)).
