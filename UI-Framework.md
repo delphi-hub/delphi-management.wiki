@@ -13,3 +13,12 @@
  
 The main difference between the compared technologies is that React, in contrast to the others, is a UI library and Vue, Nuxt, and Angular are fully fledged frameworks. The difference in using a library and a framework is that the later provides more out of the box functionalities, whereas the former enable the developers to choose on their own which technology they want to use for every feature. When using a framework the developers are bound to the features and functionality provided by it's implementation, but they don't have to implement and choose which implementation should be used. In contrast, when using a library the developers need to choose a framework for each new functionality they want to use, which enables them to customise their technology stack.
  
+**2. Support for Scala Play**
+
+Currently, the backend is based on the Scala Play framework and therefore it is essential that the chosen UI framework is able to work with Scala Play.
+The following articles provide an overview of how to integrate a Scala Play backend and a UI frontend based on Angular and React:
+[react-scalaPlay](https://medium.com/@yohan.gz/react-with-play-framework-2-6-x-a6e15c0b7bd),
+[angular-scalaPlay](https://medium.com/unicorn-supplies/angular-vs-react-vs-vue-a-2017-comparison-c5c52d620176).
+Our research showed that the integration of vue.js and nuxt with Scala Play should be possible, but there are no elaborated examples showing implementations of these technologies.
+
+
